@@ -1,0 +1,27 @@
+<svg width="54" height="54" viewBox="0 0 54 54" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="53.1143" height="53.1143" rx="9.95894" fill="#B9E0FF"/>
+<g filter="url(#filter0_f_1_3173)">
+<rect x="7.74585" y="7.74585" width="15.4917" height="15.4917" rx="7.74584" fill="#52B2FF"/>
+</g>
+<g clip-path="url(#clip0_1_3173)">
+<path d="M36.9524 24.4795V40.3694H12.7466" stroke="#123984" stroke-width="1.10655" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M35.7998 23.4112V16.1638H30.0365V18.5129" stroke="#123984" stroke-width="1.10655" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16.2628 22.9242L26.0023 15.0482L39.2 26.3824" stroke="#123984" stroke-width="1.10655" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M21.3289 26.4097V31.1886" stroke="#123984" stroke-width="1.10655" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M21.3461 36.1034H26.0155" stroke="#123984" stroke-width="1.10655" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M17.5354 38.0019C18.5495 38.0019 19.3716 37.152 19.3716 36.1035C19.3716 35.055 18.5495 34.2051 17.5354 34.2051C16.5213 34.2051 15.6992 35.055 15.6992 36.1035C15.6992 37.152 16.5213 38.0019 17.5354 38.0019Z" stroke="#123984" stroke-width="1.10655" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M29.78 38.0019C30.7941 38.0019 31.6162 37.152 31.6162 36.1035C31.6162 35.055 30.7941 34.2051 29.78 34.2051C28.7659 34.2051 27.9438 35.055 27.9438 36.1035C27.9438 37.152 28.7659 38.0019 29.78 38.0019Z" stroke="#123984" stroke-width="1.10655" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M33.5185 36.103H34.3356C34.2548 31.2318 30.4846 31.2934 29.0948 31.1889C28.8704 31.1721 28.8153 31.0238 28.7592 30.7992C28.4649 29.6215 27.2426 26.372 22.849 26.3953C22.7364 26.3958 21.7291 26.3953 21.6197 26.3986C16.3701 26.5584 15.6627 29.7568 15.5729 30.8523C15.5554 31.0669 15.3968 31.2197 15.1956 31.278C12.8745 31.952 12.9693 36.1029 12.9693 36.1029H13.6287" stroke="#123984" stroke-width="1.10655" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15.3719 31.1886H29.0955" stroke="#123984" stroke-width="1.10655" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<filter id="filter0_f_1_3173" x="2.21311" y="2.21311" width="26.5572" height="26.5572" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="2.76637" result="effect1_foregroundBlur_1_3173"/>
+</filter>
+<clipPath id="clip0_1_3173">
+<rect width="27.6637" height="27.6637" fill="white" transform="translate(12.172 13.2786)"/>
+</clipPath>
+</defs>
+</svg>
